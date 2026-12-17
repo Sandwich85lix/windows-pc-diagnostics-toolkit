@@ -30,3 +30,17 @@ questions. This toolkit bundles those checks into one menu-driven application.
 ```powershell
 git clone https://github.com/YOUR_USERNAME/windows-pc-diagnostics-toolkit.git
 cd windows-pc-diagnostics-toolkit
+
+## Screenshots
+
+### Main menu
+![Main menu](screenshots/menu.png)
+
+### System information
+![System information](screenshots/system-info.png)
+
+### Storage diagnostics
+![Storage diagnostics](screenshots/storage-check.png)
+
+### Network diagnostics
+![Network diagnostics](screenshots/network-check.png)
