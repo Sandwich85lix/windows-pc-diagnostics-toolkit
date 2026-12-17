@@ -28,7 +28,7 @@ questions. This toolkit bundles those checks into one menu-driven application.
 ## Installation
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/windows-pc-diagnostics-toolkit.git
+git clone https://github.com/Sandwich85lix/windows-pc-diagnostics-toolkit.git
 cd windows-pc-diagnostics-toolkit
 
 ## Screenshots
