@@ -1,0 +1,24 @@
+# Diagnostic reports (NEVER commit personal system info)
+reports/*.txt
+reports/*.log
+reports/*.csv
+reports/*.html
+!reports/.gitkeep
+
+# PowerShell
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
